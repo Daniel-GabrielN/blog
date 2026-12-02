@@ -1,7 +1,7 @@
 ---
 layout: post
 title: The pressure on tech workers in the AI era
-last_modified_at: 2026-02-12
+last_modified_at: 2026-12-02
 ---
 
 ## Executive summary
