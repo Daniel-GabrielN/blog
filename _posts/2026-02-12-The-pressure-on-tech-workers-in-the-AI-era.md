@@ -4,8 +4,6 @@ title: The pressure on tech workers in the AI era
 last_modified_at: 2026-12-02
 ---
 
-# The pressure on tech workers in the AI era
-
 ## Executive summary
 
 - **Expectations are miscalibrated.** The productivity gain from AI is real but modest. The costs land on review, lost understanding, and production incidents, not on the line item that was promised.
